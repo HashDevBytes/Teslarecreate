@@ -1,0 +1,95 @@
+.d1{
+   width: 100vw;
+   height: 8vh;
+   background-color:white; 
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-family: "Gotham SSm";
+   font-size:  14px;;
+   color:rgb(71, 71, 71);
+
+}
+.body{
+    margin: 0px;
+}
+.d2{
+    width: 100vw;
+    height: 92vh;
+    background-color:transparent;
+    position: fixed;
+
+}
+.a{
+    color:rgb(71, 71, 71) ;
+    text-underline-offset: 3px;
+}
+.i{
+    width: 120px;
+    margin-top: 22px;
+    margin-left: 48px;
+}
+.item1{
+    color: white;
+    font-family:"Gotham SSm";
+    font-size: 14px;
+    font-weight: 500;
+    display: inline;
+    margin-left: 24px
+}
+.list1{
+    margin-top: -20px;
+    margin-left: 250px;
+}
+
+
+.list2{
+    margin-top:  -32px; 
+    margin-left: 1000px;
+}
+
+.text1{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family:"Gotham SSm";
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: 64px;
+}
+
+.text2{
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family: "Gotham SSm";
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.d3{
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+}
+.btn{
+    width: 270px;
+    height: 45px;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    font-family: "Gotham SSm";
+    font-size: 14px;
+    border-color: white;
+    border-style: solid;
+    border-radius: 3px;
+    border-width: 3px;
+    cursor: pointer;
+
+}
+.video{
+    width: 100vw;
+    height: 92vh;
+    object-fit: cover;
+    position: fixed;
+}
